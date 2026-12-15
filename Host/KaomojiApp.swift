@@ -1,0 +1,2 @@
+import SwiftUI
+@main struct KaomojiApp: App { @State private var input = ""; var body: some Scene { WindowGroup { VStack(spacing:20){Text("顏語 Kaomoji").font(.largeTitle);Text("設定 → 一般 → 鍵盤 → 鍵盤 → 新增鍵盤 → 顏語");TextField("在此測試鍵盤",text: $input).textFieldStyle(.roundedBorder)}.padding().frame(maxWidth: .infinity, maxHeight: .infinity).background(Color(red:230/255.0,green:242/255.0,blue:1).ignoresSafeArea()).foregroundColor(Color(red:49/255.0,green:85/255.0,blue:117/255.0)) } } }
